@@ -1,1 +1,13 @@
-Welcome to the k8slessons wiki!
+# Home
+
+## Lesson Approach
+This wiki is the companion to a collection of source code files and Kubernetes manifests that are used to teach some basic Kubernetes operations concepts.
+
+The source is divided into a series of branches that build on each other. If you've seen our [Go Lessons](https://github.com/solarwinds/golessons) repo, this approach should be familiar to you.
+
+To maximize your learning, we recommend that you follow along with the moderator, writing your own code to match each lesson as it's being discussed. However because the lessons are implemented as a collection of branches, it's possible at any given time to jump ahead or back.
+
+## Pre-Work
+A small amount of setup and verification is required for you to be successful in working on these lessons. Please follow the instructions on the [[Pre-Work]] page to ensure you're ready to learn on the day of the workshop!
+
+
