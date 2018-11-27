@@ -1,0 +1,1 @@
+The lessons proceed in a series of Git branches
