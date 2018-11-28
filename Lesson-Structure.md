@@ -26,7 +26,7 @@ several themes. The branches contain working code summarized below.
 
 *Themes:* replacing our Redis manifests with a community Helm chart; managing auth responsibly
 
-  * `lesson3/0-helm-for-redis` - install Redis with Helm; note construction
+  * `lesson3/0-helm-for-redis` - install [Redis with Helm](https://github.com/helm/charts/tree/master/stable/redis#installing-the-chart); note construction
   * `lesson3/1-enhance-for-redis-auth` - update main.go to assume Redis auth; update Deployment spec to inject auth; Helm templating in action
 
 
