@@ -3,8 +3,9 @@
 ## Installation
 
 
-** NOTE TO WINDOWS USERS**
-Please install the [Chocolatey package manager](https://chocolatey.org) if you don't have it already.
+**NOTE TO WINDOWS USERS**
+* Please install the [Chocolatey package manager](https://chocolatey.org) if you don't have it already.
+* Run your commands in a Powershell prompt as admin
 
 ### Basics
 You should have the following installed on your laptop **prior** to the
