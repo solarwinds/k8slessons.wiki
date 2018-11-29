@@ -41,7 +41,7 @@ We will be using the [Kubernetes package manager Helm](https://helm.sh) during s
 
 #### macOS
 
-`brew install helm`
+`brew install kubernetes-helm`
 
 #### Windows
 
