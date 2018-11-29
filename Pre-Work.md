@@ -13,7 +13,27 @@ workshop.
 * Git
 * Go
 * Docker (be sure you have a version that contains Kubernetes and you've turned Kubernetes on in settings)
-* kubectl (the Kubernetes CLI tool)
+
+Other steps follow.
+
+### This Repo!
+We'll be working with branches in this repo, so clone it into the proper location in the $GOPATH.
+
+```
+mkdir $GOPATH/src/github.com/solarwinds
+cd $GOPATH/src/github.com/solarwinds
+git clone git@github.com:solarwinds/k8slessons
+```
+
+
+### dep
+We have a couple minor dependencies to install. Make sure you have [Dep](https://github.com/golang/dep) on your box and then run the `ensure` command to install:
+
+```
+curl https://raw.githubusercontent.com/golang/dep/master/install.sh | sh
+cd $GOPATH/src/github.com/solarwinds/k8slessons
+dep ensure
+```
 
 ### Mage
 [Mage](https://magefile.org) is a Make-like build tool that simplifies working with Go projects on multiple platforms.
