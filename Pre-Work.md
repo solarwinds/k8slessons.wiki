@@ -20,12 +20,21 @@ Other steps follow.
 ### This Repo!
 We'll be working with branches in this repo, so clone it into the proper location in the $GOPATH.
 
+#### macOS
+
 ```
 mkdir $GOPATH/src/github.com/solarwinds
 cd $GOPATH/src/github.com/solarwinds
 git clone git@github.com:solarwinds/k8slessons
 ```
 
+#### Windows
+
+```
+mkdir $env:GOPATH\src\github.com\solarwinds
+cd $env:GOPATH\src\github.com\solarwinds
+git clone git@github.com:solarwinds/k8slessons
+```
 
 ### dep
 We have a couple minor dependencies to install. Make sure you have [Dep](https://github.com/golang/dep) on your box and then run the `ensure` command to install:
@@ -43,7 +52,7 @@ dep ensure
 ```
 choco install dep
 dep init
-cd $GOPATH/src/github.com/solarwinds/k8slessons
+cd $env:GOPATH\src\github.com\solarwinds\k8slessons
 dep ensure
 ```
 
@@ -51,11 +60,18 @@ dep ensure
 ### Mage
 [Mage](https://magefile.org) is a Make-like build tool that simplifies working with Go projects on multiple platforms.
 
-```bash
+#### macOS
+```
 go get -u -d github.com/magefile/mage
 cd $GOPATH/src/github.com/magefile/mage
 go run bootstrap.go
 ```
+
+#### Windows
+```
+go get -u -d github.com/magefile/mage
+cd $env:GOPATH\src\github.com\magefile\mage
+go run bootstrap.go
 
 
 ### Kubectl
