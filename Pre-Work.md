@@ -72,6 +72,7 @@ go run bootstrap.go
 go get -u -d github.com/magefile/mage
 cd $env:GOPATH\src\github.com\magefile\mage
 go run bootstrap.go
+```
 
 
 ### Kubectl
@@ -99,4 +100,8 @@ We will be using the [Kubernetes package manager Helm](https://helm.sh) during s
 After installation, you must install Tiller, the server side component:
 
 `helm init`
+
+
+### Postman
+Postman is a front-end to Curl. [Download and install](https://www.getpostman.com) the proper version for your platform.
 
