@@ -29,11 +29,23 @@ git clone git@github.com:solarwinds/k8slessons
 ### dep
 We have a couple minor dependencies to install. Make sure you have [Dep](https://github.com/golang/dep) on your box and then run the `ensure` command to install:
 
+#### macOS
+
 ```
 curl https://raw.githubusercontent.com/golang/dep/master/install.sh | sh
 cd $GOPATH/src/github.com/solarwinds/k8slessons
 dep ensure
 ```
+
+#### Windows
+
+```
+choco install dep
+dep init
+cd $GOPATH/src/github.com/solarwinds/k8slessons
+dep ensure
+```
+
 
 ### Mage
 [Mage](https://magefile.org) is a Make-like build tool that simplifies working with Go projects on multiple platforms.
