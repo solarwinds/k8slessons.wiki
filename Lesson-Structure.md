@@ -10,6 +10,8 @@ several themes. The branches contain working code summarized below.
 #### commands
   * `mage runCompose`
 
+---
+
 ### Lesson 1
 *Themes:* making our first K8s resources, getting grounded in kubectl
 
@@ -19,6 +21,8 @@ several themes. The branches contain working code summarized below.
 #### commands
   * [Resource management commands](https://github.com/solarwinds/k8slessons/wiki/Kubectl-CheatSheet#managing-resources)
   * [Pod logs commands](https://github.com/solarwinds/k8slessons/wiki/Kubectl-CheatSheet#viewing-pod-logs)
+
+---
 
 ### Lesson 2
 
@@ -33,6 +37,8 @@ several themes. The branches contain working code summarized below.
   * [Resource management commands](https://github.com/solarwinds/k8slessons/wiki/Kubectl-CheatSheet#managing-resources)
   * [Pod logs commands](https://github.com/solarwinds/k8slessons/wiki/Kubectl-CheatSheet#viewing-pod-logs)
   * [Deployment commands](https://github.com/solarwinds/k8slessons/wiki/Kubectl-CheatSheet#deployments)
+
+---
 
 ### Lesson 3
 
@@ -50,7 +56,7 @@ several themes. The branches contain working code summarized below.
   * [Pod logs commands](https://github.com/solarwinds/k8slessons/wiki/Kubectl-CheatSheet#viewing-pod-logs)
   * [Deployment commands](https://github.com/solarwinds/k8slessons/wiki/Kubectl-CheatSheet#deployments)
 
-
+---
 
 ### Lesson 4
 *Themes:* no new code; use the kube dashboard to explore
