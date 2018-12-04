@@ -4,7 +4,7 @@
 ## Videos
 * [Introduction to Kubernetes](https://www.edx.org/course/introduction-to-kubernetes) - an explanatory video from the Linux Foundation
 * [The Illustrated Children's Guide to Kubernetes](https://www.youtube.com/watch?v=4ht22ReBjno) - a whimsical (yet quite informative) introduction to Kubernetes from very basic principles.
-* [Containers from Scratch](https://www.youtube.com/watch?v=8fi7uSYlOdc) - a truly invaluable video describing in comprehensive detail just what *exactly* a container is. Unless you're positive you know 100% of what's going on when a container image is built/run, you should watch this.
+* [Containers from Scratch](https://www.youtube.com/watch?v=8fi7uSYlOdc) - a truly invaluable presentation describing in comprehensive detail just what *exactly* a container is. Unless you're positive you know 100% of what's going on when a container image is built/run, you should watch this.
 
 
 ## Articles
