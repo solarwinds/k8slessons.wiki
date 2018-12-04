@@ -1,4 +1,4 @@
-Further Learning about Kubernetes
+
 
 
 ## Videos
