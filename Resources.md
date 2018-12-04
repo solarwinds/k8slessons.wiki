@@ -16,10 +16,7 @@
 * [Kubernetes by Example](http://kubernetesbyexample.com) - the OpenShift team has produced this excellent collection of informational pages, organized by resource/concept
 
 ## Interesting Software
-* [Kubernetes Operations](https://github.com/kubernetes/kops) -
-  Nicknamed "kops", this is a powerful tool for building and managing
-K8s clusters. Out of the box, it's just one command to set up a small
-cluster on AWS EC2 with security groups, tags, etc.
+* [Kubernetes Operations](https://github.com/kubernetes/kops) - Nicknamed "kops", this is a powerful tool for building and managing K8s clusters. Out of the box, it's just one command to set up a small cluster on AWS EC2 with security groups, tags, etc.
 * [Skaffold](https://github.com/GoogleContainerTools/skaffold) - a tool to help in Kubernetes-based development
 * [Kube Builder](https://github.com/kubernetes-sigs/kubebuilder) - an SDK for creating custom Resource Controllers
 
