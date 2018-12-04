@@ -13,7 +13,8 @@ There are a collection of things to install prior to being able to use the code 
 `brew install go`
 
 #### Windows
-Follow [official Windows installation instructions](https://golang.org/doc/install#windows)
+* Follow [official Windows installation instructions](https://golang.org/doc/install#windows)
+* Set your [$GOPATH](https://github.com/golang/go/wiki/SettingGOPATH#windows)
 
 ---
 
