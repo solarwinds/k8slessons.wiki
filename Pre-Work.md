@@ -6,11 +6,8 @@ There are a collection of things to install prior to being able to use the code 
 * Run your commands in a Powershell prompt as admin
 * Be sure to alter your Docker settings to use Linux containers
 
-## Basics
-You should have the following installed on your laptop **prior** to the
-workshop.
 
-### Go
+### 1. Go
 
 #### macOS
 `brew install go`
@@ -20,7 +17,7 @@ Follow [official Windows installation instructions](https://golang.org/doc/insta
 
 ---
 
-### Git
+### 2. Git
 
 #### macOS
 
@@ -32,7 +29,7 @@ Follow [official Windows installation instructions](https://golang.org/doc/insta
 
 ---
 
-### Docker
+### 3. Docker
 **Be sure to activate Kubernetes in settings!**
 
 #### macOS
@@ -43,7 +40,7 @@ Install [Docker Desktop for Windows](https://docs.docker.com/docker-for-windows/
 
 ---
 
-### This Repo!
+### 4. This Repo!
 We'll be working with branches in this repo, so clone it into the proper location in the $GOPATH.
 
 #### macOS
@@ -64,7 +61,7 @@ git clone git@github.com:solarwinds/k8slessons
 
 ---
 
-### Mage
+### 5. Mage
 [Mage](https://magefile.org) is a Make-like build tool that simplifies working with Go projects on multiple platforms.
 
 #### macOS
@@ -87,7 +84,7 @@ go run bootstrap.go
 
 ---
 
-### Kubectl
+### 6. Kubectl
 
 #### macOS
 
@@ -99,7 +96,7 @@ go run bootstrap.go
 
 ---
 
-### Helm
+### 7. Helm
 We will be using the [Kubernetes package manager Helm](https://helm.sh) during some of the hands-on portion of our workshop:
 
 #### macOS
@@ -116,6 +113,14 @@ After installation, you must install Tiller, the server side component (Kubernet
 
 ---
 
-### Postman
+### 8. Postman
 Postman is a front-end to Curl. [Download and install](https://www.getpostman.com) the proper version for your platform.
 
+---
+
+### 9. Pull Docker Images
+
+Pull these early so you don't have to wait for them during the workshop!
+
+* `docker pull redis`
+* `docker pull golang:1.11`
