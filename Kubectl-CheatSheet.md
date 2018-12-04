@@ -55,7 +55,7 @@ to see a listing of various available commands.
 
 **Set a container image on a Deployment's Pod (triggering a new rollout)**
 
-`kubectl set image deployment dumbstore-web dumbstore-web=dumbstore:1.1.0`
+`kubectl set image deployment dumbstore-web dumbstore-web=dumbstore:1.1.0 --record`
 
 **Scale up a Deployment to a different number of Pods**
 
