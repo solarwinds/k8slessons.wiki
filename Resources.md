@@ -1,1 +1,20 @@
 Further Learning about Kubernetes
+
+
+## Videos
+* [Introduction to Kubernetes](https://www.edx.org/course/introduction-to-kubernetes) - an explanatory video from the Linux Foundation
+* [The Illustrated Children's Guide to Kubernetes](https://www.youtube.com/watch?v=4ht22ReBjno) - a whimsical (yet quite informative) introduction to Kubernetes from very basic principles.
+* [Containers from Scratch](https://www.youtube.com/watch?v=8fi7uSYlOdc) - a truly invaluable video describing in comprehensive detail just what *exactly* a container is. Unless you're positive you know 100% of what's going on when a container image is built/run, you should watch this.
+
+
+## Articles
+* [The Kubernetes Effect](https://www.infoq.com/articles/kubernetes-effect) - a long article describing Kubernetes as a new programming/operations paradigm. Especially helpful for experienced developers new to cloud-native concepts.
+
+## Tutorials
+* [Learn Kubernetes Basics](https://kubernetes.io/docs/tutorials/kubernetes-basics/) - official tutorial from the team, covers much of the same material as this workshop
+* [Kubernetes by Example](http://kubernetesbyexample.com) - the OpenShift team has produced this excellent collection of informational pages, organized by resource/concept
+
+## Interesting Software
+* [Skaffold](https://github.com/GoogleContainerTools/skaffold) - a tool to help in Kubernetes-based development
+* [Kube Builder](https://github.com/kubernetes-sigs/kubebuilder) - an SDK for creating custom Resource Controllers
+
