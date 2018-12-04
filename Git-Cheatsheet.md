@@ -8,7 +8,7 @@ important ones for these lessons below:
 
 **Check out an existing branch:**
 
-`git checkout BRANCH NAME`
+`git checkout BRANCH_NAME`
 
 **Abandon changes/revert to last commit**
 
