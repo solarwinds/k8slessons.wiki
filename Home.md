@@ -7,9 +7,8 @@ The source is divided into a series of branches that build on each other. If you
 
 There won't be much code written during the workshop, but we highly encourage you leverage the branch structure to let you play with things, break stuff, understand how it all works. If you get in trouble you can always just abandon your changes with Git.
 
-* [[Git Cheatsheet|Git-Cheatsheet.md]]
-* [[Kubectl Cheatsheet|Kubectl-Cheatsheet.md]]
+* [Git Cheatsheet](https://github.com/solarwinds/k8slessons/wiki/Git-Cheatsheet)
+* [Kubectl Cheatsheet](https://github.com/solarwinds/k8slessons/wiki/Kubectl-CheatSheet)
 
 ## Pre-Work
 A small amount of setup and verification is required for you to be successful in working on these lessons. Please follow the instructions on the [[Pre-Work]] page to ensure you're ready to learn on the day of the workshop!
-
