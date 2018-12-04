@@ -6,7 +6,7 @@ important ones for these lessons below:
 
 `git branch`
 
-**Check out an existing branch:**
+**Check out an existing branch**
 
 `git checkout BRANCH_NAME`
 
