@@ -20,6 +20,8 @@ workshop.
 #### Windows
 Follow [official Windows installation instructions](https://golang.org/doc/install#windows)
 
+---
+
 ### Git
 
 #### macOS
@@ -30,6 +32,8 @@ Follow [official Windows installation instructions](https://golang.org/doc/insta
 [Install the official binary](https://git-scm.com/download/win)
 
 
+---
+
 ### Docker
 **Be sure to activate Kubernetes in settings!**
 
@@ -39,6 +43,7 @@ Install [Docker Desktop for Mac](https://docs.docker.com/docker-for-mac/install/
 #### Windows
 Install [Docker Desktop for Windows](https://docs.docker.com/docker-for-windows/install/)
 
+---
 
 ### This Repo!
 We'll be working with branches in this repo, so clone it into the proper location in the $GOPATH.
@@ -59,6 +64,7 @@ cd $env:GOPATH\src\github.com\solarwinds
 git clone git@github.com:solarwinds/k8slessons
 ```
 
+---
 
 ### Mage
 [Mage](https://magefile.org) is a Make-like build tool that simplifies working with Go projects on multiple platforms.
@@ -71,12 +77,17 @@ go run bootstrap.go
 ```
 
 #### Windows
+After installation, you'll want to make sure that `$GOPATH\bin` is in
+your PATH so you don't have to reference the fully qualified filesystem
+path to run the `mage` command.
+
 ```
 go get -u -d github.com/magefile/mage
 cd $env:GOPATH\src\github.com\magefile\mage
 go run bootstrap.go
 ```
 
+---
 
 ### Kubectl
 
@@ -88,6 +99,7 @@ go run bootstrap.go
 
 `choco install kubernetes-cli`
 
+---
 
 ### Helm
 We will be using the [Kubernetes package manager Helm](https://helm.sh) during some of the hands-on portion of our workshop:
@@ -104,6 +116,7 @@ After installation, you must install Tiller, the server side component (Kubernet
 
 `helm init`
 
+---
 
 ### Postman
 Postman is a front-end to Curl. [Download and install](https://www.getpostman.com) the proper version for your platform.
