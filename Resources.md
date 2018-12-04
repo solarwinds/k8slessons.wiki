@@ -9,6 +9,7 @@ Further Learning about Kubernetes
 
 ## Articles
 * [The Kubernetes Effect](https://www.infoq.com/articles/kubernetes-effect) - a long article describing Kubernetes as a new programming/operations paradigm. Especially helpful for experienced developers new to cloud-native concepts.
+* [Extending Kubernetes: Create Controllers for Core and Custom Resources](https://medium.com/@trstringer/create-kubernetes-controllers-for-core-and-custom-resources-62fc35ad64a3) - an excellent introduction to extending and customizing Kubernetes.
 
 ## Tutorials
 * [Learn Kubernetes Basics](https://kubernetes.io/docs/tutorials/kubernetes-basics/) - official tutorial from the team, covers much of the same material as this workshop
