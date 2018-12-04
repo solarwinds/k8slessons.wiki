@@ -5,9 +5,11 @@ This wiki is the companion to a collection of source code files and Kubernetes m
 
 The source is divided into a series of branches that build on each other. If you've seen our [Go Lessons](https://github.com/solarwinds/golessons) repo, this approach should be familiar to you.
 
-To maximize your learning, we recommend that you follow along with the moderator, writing your own code to match each lesson as it's being discussed. However because the lessons are implemented as a collection of branches, it's possible at any given time to jump ahead or back.
+There won't be much code written during the workshop, but we highly encourage you leverage the branch structure to let you play with things, break stuff, understand how it all works. If you get in trouble you can always just abandon your changes with Git.
+
+* [[Git Cheatsheet|Git-Cheatsheet.md]]
+* [[Kubectl Cheatsheet|Kubectl-Cheatsheet.md]]
 
 ## Pre-Work
 A small amount of setup and verification is required for you to be successful in working on these lessons. Please follow the instructions on the [[Pre-Work]] page to ensure you're ready to learn on the day of the workshop!
-
 
