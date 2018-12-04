@@ -1,6 +1,4 @@
-# Pre-Work
-
-## Installation
+There are a collection of things to install prior to being able to use the code in this repo. This shouldn't take longer than half an hour or so.
 
 
 **NOTE TO WINDOWS USERS**
