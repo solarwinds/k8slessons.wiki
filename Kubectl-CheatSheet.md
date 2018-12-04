@@ -57,3 +57,6 @@ to see a listing of various available commands.
 
 `kubectl set image deployment dumbstore-web dumbstore-web=dumbstore:1.1.0`
 
+**Scale up a Deployment to a different number of Pods**
+
+`kubectl scale deployment dumbstore-web --replicas=5`
