@@ -6,16 +6,39 @@
 **NOTE TO WINDOWS USERS**
 * Please install the [Chocolatey package manager](https://chocolatey.org) if you don't have it already.
 * Run your commands in a Powershell prompt as admin
+* Be sure to alter your Docker settings to use Linux containers
 
-### Basics
+## Basics
 You should have the following installed on your laptop **prior** to the
 workshop.
 
-* Git
-* Go
-* Docker (be sure you have a version that contains Kubernetes and you've turned Kubernetes on in settings)
+### Go
 
-Other steps follow.
+#### macOS
+`brew install go`
+
+#### Windows
+Follow [official Windows installation instructions](https://golang.org/doc/install#windows)
+
+### Git
+
+#### macOS
+
+(should already be installed)
+
+#### Windows
+[Install the official binary](https://git-scm.com/download/win)
+
+
+### Docker
+**Be sure to activate Kubernetes in settings!**
+
+#### macOS
+Install [Docker Desktop for Mac](https://docs.docker.com/docker-for-mac/install/)
+
+#### Windows
+Install [Docker Desktop for Windows](https://docs.docker.com/docker-for-windows/install/)
+
 
 ### This Repo!
 We'll be working with branches in this repo, so clone it into the proper location in the $GOPATH.
@@ -34,26 +57,6 @@ git clone git@github.com:solarwinds/k8slessons
 mkdir $env:GOPATH\src\github.com\solarwinds
 cd $env:GOPATH\src\github.com\solarwinds
 git clone git@github.com:solarwinds/k8slessons
-```
-
-### dep
-We have a couple minor dependencies to install. Make sure you have [Dep](https://github.com/golang/dep) on your box and then run the `ensure` command to install:
-
-#### macOS
-
-```
-curl https://raw.githubusercontent.com/golang/dep/master/install.sh | sh
-cd $GOPATH/src/github.com/solarwinds/k8slessons
-dep ensure
-```
-
-#### Windows
-
-```
-choco install dep
-dep init
-cd $env:GOPATH\src\github.com\solarwinds\k8slessons
-dep ensure
 ```
 
 
@@ -97,7 +100,7 @@ We will be using the [Kubernetes package manager Helm](https://helm.sh) during s
 
 `choco install kubernetes-helm`
 
-After installation, you must install Tiller, the server side component:
+After installation, you must install Tiller, the server side component (Kubernetes must be active):
 
 `helm init`
 

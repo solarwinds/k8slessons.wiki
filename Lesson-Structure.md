@@ -19,7 +19,7 @@ several themes. The branches contain working code summarized below.
 
   * `lesson2/0-smarter-with-deployments` - using a Deployment manifest for our app; scaling
   * `lesson2/1-deployment-with-release` - triggering a rollout
-  * `lesson2/2-deployment-rollback` - fixing a fail with a rollback
+  * `lesson2/2-deployment-with-rollback` - fixing a fail with a rollback
 
 
 ### Lesson 3
