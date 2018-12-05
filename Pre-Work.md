@@ -31,6 +31,8 @@ There are a collection of things to install prior to being able to use the code 
 ---
 
 ### 3. Docker
+**If you already have Docker, make sure it's a version recent enough to have Kubernetes**
+
 **Be sure to activate Kubernetes in settings!**
 
 #### macOS
