@@ -115,7 +115,7 @@ After installation, you must install Tiller, the server side component (Kubernet
 ---
 
 ### 8. Postman
-Postman is a front-end to Curl. [Download and install](https://www.getpostman.com) the proper version for your platform.
+Postman is a front-end to Curl. [Download and install](https://www.getpostman.com) the proper version for your platform. Or alternatively, use any tool that will make it easy for you to send a payload of JSON data to an HTTP endpoint.
 
 ---
 
