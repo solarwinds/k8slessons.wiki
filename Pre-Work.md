@@ -125,4 +125,4 @@ Pull these early so you don't have to wait for them during the workshop!
 
 * `docker pull redis`
 * `docker pull golang:1.11`
-* `cd $GOPATH/src/github.com/solarwinds/k8slessons && docker build -t dumbstore:latest .`
+* Build this image -- go into the director where you have this repo and run: `docker build -t dumbstore:latest .`
