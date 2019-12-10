@@ -126,5 +126,5 @@ Postman is a front-end to Curl. [Download and install](https://www.getpostman.co
 Pull these early so you don't have to wait for them during the workshop!
 
 * `docker pull redis`
-* `docker pull golang:1.11`
+* `docker pull golang:1.13`
 * Build this image -- go into the directory where you have this repo and checkout the first branch (`git checkout lesson0/0-getting-started`), and run: `docker build -t dumbstore:latest .`
