@@ -3,7 +3,7 @@ There are a collection of things to install prior to being able to use the code 
 
 **NOTE TO WINDOWS USERS**
 * Please install the [Chocolatey package manager](https://chocolatey.org) if you don't have it already.
-* Run your commands in a Powershell prompt as admin
+* Run your commands in a **Powershell prompt as admin**
 * Be sure to alter your Docker settings to use Linux containers
 
 
