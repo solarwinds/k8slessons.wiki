@@ -108,7 +108,7 @@ We will be using the [Kubernetes package manager Helm](https://helm.sh) during s
 
 #### Windows
 
-`choco install kubernetes-helm`
+`choco install kubernetes-helm --version=2.13.0`
 
 After installation, you must install Tiller, the server side component (Kubernetes must be active):
 
