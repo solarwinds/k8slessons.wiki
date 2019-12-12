@@ -66,17 +66,17 @@ Kubernetes comes with a [dashboard](https://kubernetes.io/docs/tasks/access-appl
 
 * First, run the public multi-manifest YAML file from GitHub to turn on the dashboard (it doesn't run by default):
 
-`kubectl create -f https://raw.githubusercontent.com/kubernetes/dashboard/master/src/deploy/recommended/kubernetes-dashboard.yaml`
+`kubectl create -f https://raw.githubusercontent.com/kubernetes/dashboard/v1.10.1/src/deploy/recommended/kubernetes-dashboard.yaml`
 
 * Turn on the proxy
 
 `kubectl proxy`
 
-* Navigate to the login screen via the proxy running on 8001
+* Navigate to `http://localhost:8001/api/v1/namespaces/kube-system/services/https:kubernetes-dashboard:/proxy/#!/login`
 
-`http://localhost:8001/api/v1/namespaces/kube-system/services/https:kubernetes-dashboard:/proxy/#!/login`
+* You need a token!
 
-* Click "SKIP"
+* Follow [these instructions](https://github.com/kubernetes/dashboard/blob/master/docs/user/access-control/creating-sample-user.md#creating-sample-user) to set up the RBAC structures to create a user token
 
 * Use the UI to explore the various Resources running in various namespaces for Dumbstore, the dashboard, and K8s itself.  What new kinds of Resources can you now go learn about? :-)
 
